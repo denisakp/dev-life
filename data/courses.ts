@@ -40,6 +40,22 @@ export interface Course {
 
 const courses: Course[] = [
   {
+    slug: "ml-big-data",
+    title: "Machine Learning & Big Data",
+    description:
+      "Prédiction, ciblage et prise de décision à partir des données : préparation d'enquêtes ménages, données massives (Parquet, DuckDB, Spark), régression, classification, interprétation, causalité et usage responsable.",
+    semester: "2026-2027, Master 2 Économie (MFDD)",
+    language: "fr",
+    materials: [
+      {
+        type: "lecture",
+        title: "Support de cours",
+        url: "https://drive.google.com/file/d/1eTf2rz8Pa3qRPqHAOoJG0dlycQfjBXTE/view?usp=sharing"
+      }
+    ],
+    schools: ["UCAO-UUT"]
+  },
+  {
     slug: "big-data-security",
     title: "Big Data & Security",
     description:
